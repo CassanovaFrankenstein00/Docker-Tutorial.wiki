@@ -4,7 +4,7 @@ Please get this done before class so we have time to go through the lesson and l
 
 ## Install docker desktop - windows amd64 version
      https://www.docker.com/products/docker-desktop/ 
-    *Make sure 'Use WSL 2 instead of Hyper-V' is checked
+*Make sure 'Use WSL 2 instead of Hyper-V' is checked
 
 ## Install WSL(windows subsystem for Linux)
 
