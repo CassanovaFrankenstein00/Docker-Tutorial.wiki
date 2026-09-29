@@ -18,7 +18,7 @@ to follow some prompts to complete the installation.
 Restart your computer 
 
 There will be a pop up that will ask you to create a Linux login in the cli. 
-It will most likely default your username to your windows user and you just need
+It will most likely use default your username to your windows user and you just need
 to create and verify a password. 
 
 ## Turn on WSL integration 
