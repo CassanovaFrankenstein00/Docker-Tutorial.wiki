@@ -7,8 +7,8 @@ Please get this done before class so we have time to go through the lesson and l
 *Make sure 'Use WSL 2 instead of Hyper-V' is checked
 
 ##  Install WSL(windows subsystem for Linux)
-    - open PowerShell as admin - right click start button then click terminal(admin)
-    enter the command:
+Open PowerShell as admin - right click start button then click terminal(admin)
+enter the command:
 
      wsl --install
 
