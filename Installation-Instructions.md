@@ -31,7 +31,7 @@ You will now be able to use the Docker inside Linux.
 
 Go to your start menu, find and click on ubuntu, which will open the Linux CLI
 
-To confirm Docker is running correctly go to your cli and run:
+To confirm Docker is running correctly go to your terminal and run:
     
     docker run hello-world
 
