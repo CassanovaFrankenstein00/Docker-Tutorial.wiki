@@ -1,18 +1,18 @@
 # Lab Instructions
 
 
-- install the dev container extension:
+Install the dev container extension:
 
     https://code.visualstudio.com/assets/docs/devcontainers/tutorial/dev-containers-extension.png
 
-- Create a folder in your home directory
+Create a folder in your home directory
 
-- open that folder in vs code
+Open that folder in vs code
 
-- create a new file and name it: Dockerfile without using a file extension
+Create a new file and name it: Dockerfile without using a file extension
     *Note: The file must be named 'Dockerfile' exactly
 
--  inside the the Dockerfile paste the following code:
+Inside the the Dockerfile paste the following code:
 
     FROM python:3.12-slim 
     WORKDIR /app
@@ -25,12 +25,12 @@ COPY allows you to copy any files or folders from your host system
 CMD has two parameters, the first is what the command is to be called and the 
 second parameter is the file that should be executed when the command is called 
 
-- Create a python script and name it: python.py. For simplicity you can add:
+Create a python script and name it: python.py. For simplicity you can add:
 
 	print("Hello World")
 
 
-- Once you have both files created run in the vscode terminal:
+Once you have both files created run in the vscode terminal:
 
      docker build -t python       
 
