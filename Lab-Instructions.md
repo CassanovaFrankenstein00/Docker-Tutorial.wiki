@@ -54,14 +54,18 @@ Return to the same terminal you used to build the first image. Make sure you’r
      docker build -t python .   
     
 The program will wait for 30 seconds before printing the new message. We’ll use that time to practice stopping the container.
+
 Once the build finishes, open Docker Desktop and go to Images. Find python with the latest tag and click Run. Click Run again in the window that opens to create and start a new container with your updated code.
+
 Starting the old container won’t include your changes. Follow the steps below right away so you can stop the new container before the 30 seconds are up.
-Practice Using the Container Controls
-Check that the new container’s status says Running.
-Click Stop before the 30 seconds are up.
-Check that the container has stopped.
-Click Start to run it again. This starts the program from the beginning, so the 30-second wait starts over too.
-Let the program finish, then open Logs to see “Hello! I updated my Docker program.”
-Remove this stopped practice container using the trash button. Keep the image.
-What We Learned
+
+### Practice Using the Container Controls
+1. Check that the new container’s status says Running.
+2. Click Stop before the 30 seconds are up.
+3. Check that the container has stopped.
+4. Click Start to run it again. This starts the program from the beginning, so the 30-second wait starts over too.
+5. Let the program finish, then open Logs to see “Hello! I updated my Docker program.”
+6. Remove this stopped practice container using the trash button. Keep the image.
+
+## What We Learned
 We learned what Docker is, why we would use it, and how Dockerfiles, images, and containers work together. We built an image with our Python program and ran it in Docker Desktop. Then we checked the logs to see “Hello World.” Once the program was done, the container stopped. Our image is still saved, so we can run it again. We also changed our message, rebuilt the image, and created a new container to see the change. We practiced stopping, starting, and removing a container while keeping the image.
