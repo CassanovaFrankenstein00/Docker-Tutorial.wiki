@@ -20,8 +20,11 @@ Inside the the Dockerfile paste the following code:
     CMD ["python", "python.py"] 
 
 FROM tells docker which image to use 
+
 WORKDIR creates a working directory for the app inside the container
+
 COPY allows you to copy any files or folders from your host system
+
 CMD has two parameters, the first is what the command is to be called and the 
 second parameter is the file that should be executed when the command is called 
 
