@@ -1,5 +1,5 @@
 ### Navigation
 * [[Home]]
-* [[Instillation Instructions]]
+* [[Installation Instructions]]
 * [[Docker Lesson]]
 * [[Lab Instructions]]
