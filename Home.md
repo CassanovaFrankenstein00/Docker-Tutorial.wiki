@@ -20,6 +20,6 @@ By the end of this training, everyone will be able to:
 
 6.Stop, start, and remove a container.
 
-**What should you know before starting?**
+## **What should you know before starting?**
 
 You should know how to create a folder, open and save files, and copy and paste code. We’ll provide the Python code and explain the commands we use
