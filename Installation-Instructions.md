@@ -2,11 +2,11 @@
 Follow our setup instructions to install Docker Desktop, WSL with Ubuntu, and Visual Studio Code. Turn on WSL integration for Ubuntu in Docker Desktop, then run the hello-world test from the instructions to make sure it works.
 Please get this done before class so we have time to go through the lesson and lab together. If you run into problems, let us know before class so we can help.
 
-Install docker desktop - windows amd64 version
+## Install docker desktop - windows amd64 version
     - https://www.docker.com/products/docker-desktop/ 
-    - Make sure 'Use WSL 2 instead of Hyper-V' is checked
+*Make sure 'Use WSL 2 instead of Hyper-V' is checked
 
- Install WSL(windows subsystem for Linux)
+##  Install WSL(windows subsystem for Linux)
     - open PowerShell as admin - right click start button then click terminal(admin)
     enter the command:
 
