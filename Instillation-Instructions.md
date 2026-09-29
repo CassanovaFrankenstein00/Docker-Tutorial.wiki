@@ -10,7 +10,7 @@ Install docker desktop - windows amd64 version
     - open PowerShell as admin - right click start button then click terminal(admin)
     enter the command:
 
-wsl --install
+     wsl --install
 
 Windows subsystem for Linux and ubuntu will both be downloaded and installed, you may have 
 to follow some prompts to complete the installation.
