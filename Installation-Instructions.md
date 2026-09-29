@@ -21,7 +21,7 @@ There will be a pop up that will ask you to create a Linux login in the cli.
 It will most likely default your username to your windows user and you just need
 to create and verify a password. 
 
-Turn on WSL integration 
+## Turn on WSL integration 
     - Open Docker Desktop and go to settings, should be upper right hand corner
     - Go to resources and select WSL integration
     - Toggle switch to enable integration for Ubuntu
