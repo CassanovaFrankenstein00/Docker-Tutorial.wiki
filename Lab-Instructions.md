@@ -1,10 +1,5 @@
 # Lab Instructions
 
-
-Install the dev container extension:
-
-    https://code.visualstudio.com/assets/docs/devcontainers/tutorial/dev-containers-extension.png
-
 Create a folder in your home directory
 
 Open that folder in vs code
