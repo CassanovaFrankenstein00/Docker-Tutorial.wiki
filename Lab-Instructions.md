@@ -35,7 +35,7 @@ Create a python script and name it: python.py. For simplicity you can add:
 
 Once you have both files created run in the vscode terminal:
 
-     docker build -t python       
+     docker build -t python .
 
 This command builds our image using the Dockerfile. If the Python image we need isn’t already on our computer, Docker downloads it from Docker Hub. Downloading an image is called pulling. Docker then adds our program so we can run it in a container.
 
