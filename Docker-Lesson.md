@@ -34,7 +34,7 @@ COPY . . — Copies the files from our project folder into /app. This includes o
 
 CMD ["python", "python.py"] — Tells the container to run our python.py file using Python when it starts.
 
-**Key Points:**
+## **Key Points:**
 
 -Docker helps us package a program with the software it needs.
 
