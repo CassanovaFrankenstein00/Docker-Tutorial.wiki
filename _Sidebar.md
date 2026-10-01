@@ -1,4 +1,6 @@
 ### Navigation
-* [Home](Home)
-* [Installation Instructions](Installation Instructions)
-* [Docker Lesson](Docker Lesson)
+* [[Home]]
+* [[Installation Instructions]]
+* [[Docker Lesson]]
+* [[Lab Instructions]]
+* [[Docker Quiz]]
