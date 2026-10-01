@@ -27,8 +27,11 @@ In our example, the Python program runs inside the container and prints a messag
 ## What do the lines in our Dockerfile mean? 
 
 FROM python:3.12-slim — Starts with an image that already includes Python 3.12. The slim version includes fewer extra tools to keep it smaller.
+
 WORKDIR /app — Creates a folder called /app inside the image and makes it the working folder for the steps that follow.
+
 COPY . . — Copies the files from our project folder into /app. This includes our python.py file.
+
 CMD ["python", "python.py"] — Tells the container to run our python.py file using Python when it starts.
 
 Key Points:
