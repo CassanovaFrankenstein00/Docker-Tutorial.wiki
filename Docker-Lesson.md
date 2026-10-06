@@ -36,12 +36,12 @@ CMD ["python", "python.py"] — Tells the container to run our python.py file us
 
 ## **Key Points:**
 
--Docker helps us package a program with the software it needs.
+- Docker helps us package a program with the software it needs.
 
--A Dockerfile gives Docker the instructions to build an image.
+- A Dockerfile gives Docker the instructions to build an image.
 
--An image is the saved package.
+- An image is the saved package.
 
--A container is where we run the program using that image.
+- A container is where we run the program using that image.
 
--Our container stops when the program is done, but we can use the image again.
+- Our container stops when the program is done, but we can use the image again.
