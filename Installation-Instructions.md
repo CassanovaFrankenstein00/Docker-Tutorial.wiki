@@ -17,9 +17,7 @@ to follow some prompts to complete the installation.
 
 Restart your computer 
 
-There will be a pop up that will ask you to create a Linux login in the cli. 
-It will most likely use default your username to your windows user and you just need
-to create and verify a password. 
+When Ubuntu opens, follow the prompts to create a Linux username and password. You won’t see any characters while typing your password. That’s normal—type it and press Enter, then type it again to confirm. Remember this password because you may need it when running commands with sudo.
 
 ## Turn on WSL integration 
 * Open Docker Desktop and go to settings, should be upper right hand corner
