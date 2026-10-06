@@ -14,14 +14,10 @@ Inside the the Dockerfile paste the following code:
     COPY . .
     CMD ["python", "python.py"] 
 
-FROM tells docker which image to use 
-
-WORKDIR creates a working directory for the app inside the container
-
-COPY allows you to copy any files or folders from your host system
-
-CMD has two parameters, the first is what the command is to be called and the 
-second parameter is the file that should be executed when the command is called 
+- FROM python:3.12-slim — Starts with an image that already includes Python 3.12. The slim version includes fewer extra tools to keep it smaller.
+- WORKDIR /app — Creates a folder called /app inside the image and makes it the working folder for the steps that follow.
+- COPY . . — Copies the files from our project folder into /app. This includes our python.py file.
+- CMD ["python", "python.py"] — Tells the container to run our python.py file using Python when it starts.
 
 Create a python script and name it: python.py. For simplicity you can add:
 
