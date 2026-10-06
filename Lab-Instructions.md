@@ -2,6 +2,8 @@
 
 Create a folder in your home directory
 
+<img width="1125" height="634" alt="Screenshot 2026-10-06 164014" src="https://github.com/user-attachments/assets/86d84454-90da-438e-8602-bf5a9d0fe6ff" />
+
 Open that folder in vs code
 
 Create a new file and name it: Dockerfile without using a file extension
@@ -14,6 +16,8 @@ Inside the the Dockerfile paste the following code:
     COPY . .
     CMD ["python", "python.py"] 
 
+<img width="1920" height="1032" alt="Screenshot 2026-10-06 164049" src="https://github.com/user-attachments/assets/9c34878d-daef-4118-9afd-c097955b2538" />
+
 - FROM python:3.12-slim — Starts with an image that already includes Python 3.12. The slim version includes fewer extra tools to keep it smaller.
 - WORKDIR /app — Creates a folder called /app inside the image and makes it the working folder for the steps that follow.
 - COPY . . — Copies the files from our project folder into /app. This includes our python.py file.
@@ -23,17 +27,25 @@ Create a python script and name it: python.py. For simplicity you can add:
 
 	print("Hello World")
 
+<img width="1920" height="1032" alt="Screenshot 2026-10-06 164110" src="https://github.com/user-attachments/assets/ef191955-d02e-4d84-a435-167f60742c7f" />
+
 
 Once you have both files created run in the vscode terminal:
 
      docker build -t python .
 *It looks like a typo, but don't forget the period at the end of the command. It tells docker to pull the files from the current directory.
 
+<img width="1920" height="1032" alt="Screenshot 2026-10-06 164239" src="https://github.com/user-attachments/assets/59701bf5-ec7e-4a9c-850c-97024254c6a8" />
+
 This command builds our image using the Dockerfile. If the Python image we need isn’t already on our computer, Docker downloads it from Docker Hub. Downloading an image is called pulling. Docker then adds our program so we can run it in a container.
 
 Now you can go to docker desktop, find the image you just built and press the play logo
 
+<img width="1272" height="721" alt="Screenshot 2026-10-06 164332" src="https://github.com/user-attachments/assets/06b1e46d-9bfe-4af6-bc09-1a31cd9038a6" />
+
 Docker desktop will now ask you if you want to run the container, click yes. Docker will show the output of the container in the container logs.
+
+<img width="1272" height="721" alt="Screenshot 2026-10-06 164342" src="https://github.com/user-attachments/assets/efe17f2b-3429-4b77-9a44-57d0d6ead74a" />
 
 ## Update the Program
 Our original program finishes so quickly that we don’t have time to stop the container ourselves. We’re adding a 30-second pause so we can practice stopping and starting it. import time lets us use time.sleep(30), which tells the program to wait 30 seconds before printing our message.
@@ -44,6 +56,8 @@ Replace the code in python.py with the updated code provided below, then save th
      time.sleep(30)
      print("Hello! I updated my Docker program.")
 
+<img width="1920" height="1032" alt="Screenshot 2026-10-06 164757" src="https://github.com/user-attachments/assets/84c3dd64-655c-47b6-abee-3dc0c26e1fe5" />
+
 Return to the same terminal you used to build the first image. Make sure you’re still in the folder containing your Dockerfile and python.py, then run the build command below again.
 
      docker build -t python .   
@@ -51,6 +65,8 @@ Return to the same terminal you used to build the first image. Make sure you’r
 The program will wait for 30 seconds before printing the new message. We’ll use that time to practice stopping the container.
 
 Once the build finishes, open Docker Desktop and go to Images. Find python with the latest tag and click Run. Click Run again in the window that opens to create and start a new container with your updated code.
+
+<img width="1272" height="721" alt="Screenshot 2026-10-06 165034" src="https://github.com/user-attachments/assets/5fca886d-2e66-4537-8931-97757e476758" />
 
 Starting the old container won’t include your changes. Follow the steps below right away so you can stop the new container before the 30 seconds are up.
 
