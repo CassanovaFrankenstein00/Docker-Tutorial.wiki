@@ -8,17 +8,17 @@ In this training, we’ll go over what Docker is and why we would use it. We’l
 
 By the end of this training, everyone will be able to:
 
-1..Explain what Docker does and why it is useful.
+1. Explain what Docker does and why it is useful.
 
-2.Describe the difference between an image and a container
+2. Describe the difference between an image and a container
 
-3.Download an image using Docker.
+3. Download an image using Docker.
 
-4.Create and run a container from an image.
+4. Create and run a container from an image.
 
-5.Check whether a container is running and view its logs.
+5. Check whether a container is running and view its logs.
 
-6.Stop, start, and remove a container.
+6. Stop, start, and remove a container.
 
 ## **What should you know before starting?**
 
