@@ -67,3 +67,12 @@ Starting the old container won’t include your changes. Follow the steps below 
 
 ## What We Learned
 We learned what Docker is, why we would use it, and how Dockerfiles, images, and containers work together. We built an image with our Python program and ran it in Docker Desktop. Then we checked the logs to see “Hello World.” Once the program was done, the container stopped. Our image is still saved, so we can run it again. We also changed our message, rebuilt the image, and created a new container to see the change. We practiced stopping, starting, and removing a container while keeping the image.
+
+
+## Docker Quiz
+Complete the Docker Quiz to check what you learned: https://docs.google.com/forms/d/e/1FAIpQLSfIOuoyZwq1PG3W9s0ER-BoBPBAQ-ieQD2k0juM1919q1GJqw/viewform?usp=publish-editor
+
+## Training Feedback:
+Let us know what helped and what we could do better: https://docs.google.com/forms/d/e/1FAIpQLSdgyXOqXQmI2xx06mW-ASMWfDzuDj3S1ZLbIP2xHiakrFwg8g/viewform?usp=publish-editor
+
+
