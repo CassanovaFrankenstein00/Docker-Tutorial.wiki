@@ -1,5 +1,9 @@
 # Lab Instructions
 
+# Video WalkThrough
+Watch this video to follow along with the lab or review the steps afterward.
+https://drive.google.com/file/d/1xpgF25Kf-YoFJRYwZOsrx43sj2MJa-vJ/view?usp=sharing
+
 Create a folder in your home directory
 
 <img width="1415" height="764" alt="Screenshot 2026-10-06 165700" src="https://github.com/user-attachments/assets/dcdebbc8-8000-4ca3-bead-172d3a61fc5d" />
