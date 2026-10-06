@@ -2,7 +2,7 @@
 
 Create a folder in your home directory
 
-<img width="1125" height="634" alt="Screenshot 2026-10-06 164014" src="https://github.com/user-attachments/assets/86d84454-90da-438e-8602-bf5a9d0fe6ff" />
+<img width="1415" height="764" alt="Screenshot 2026-10-06 165700" src="https://github.com/user-attachments/assets/dcdebbc8-8000-4ca3-bead-172d3a61fc5d" />
 
 Open that folder in vs code
 
