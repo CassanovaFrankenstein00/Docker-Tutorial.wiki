@@ -69,7 +69,7 @@ We learned what Docker is, why we would use it, and how Dockerfiles, images, and
 ## Docker Quiz
 Complete the Docker Quiz to check what you learned: https://docs.google.com/forms/d/e/1FAIpQLSfIOuoyZwq1PG3W9s0ER-BoBPBAQ-ieQD2k0juM1919q1GJqw/viewform?usp=publish-editor
 
-## Training Feedback:
+## Training Feedback
 Let us know what helped and what we could do better: https://docs.google.com/forms/d/e/1FAIpQLSdgyXOqXQmI2xx06mW-ASMWfDzuDj3S1ZLbIP2xHiakrFwg8g/viewform?usp=publish-editor
 
 
